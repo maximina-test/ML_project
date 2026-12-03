@@ -3,7 +3,7 @@
 
 Proyecto final del módulo de Machine Learning · Bootcamp de Data Science · The Bridge
 
-**Autor:** [Tu nombre y apellidos]
+**Autor:** Maxima Milano
 
 ---
 
